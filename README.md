@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17685405.svg)](https://doi.org/10.5281/zenodo.17685405)
 
-**The paper (September 2026):** *Qualia Algebra: A Mathematical Framework for Consciousness, from First Principles to Working Semantics* — preprint on Zenodo, [doi.org/10.5281/zenodo.22968135](https://doi.org/10.5281/zenodo.22968135) ([record page](https://zenodo.org/records/22968135)). The deposit holds the paper as PDF and Markdown, and a supplementary archive with the dictionary snapshot and the study scripts. Where the documents in this repository differ from the paper, the paper governs (see its Appendix C).
+**The paper (September 2026, revised October 2026):** *Qualia Algebra: A Mathematical Framework for Consciousness, from First Principles to Working Semantics* — preprint on Zenodo, [doi.org/10.5281/zenodo.23308151](https://doi.org/10.5281/zenodo.23308151) ([record page](https://zenodo.org/records/23308151)). The deposit holds the paper as PDF and Markdown, and a supplementary archive with the dictionary snapshot and the study scripts. Where the documents in this repository differ from the paper, the paper governs (see its Appendix C).
 
 Qualia Algebra (QA) starts from the one fact that survives total skepticism, *I exist*. From there it develops a grammar of how experience manifests, a geometry of meaning, a bound on how much an observer can hold, and an account of how a shared world forms among many observers. It then builds that geometry into a working semantic dictionary and tests it. Every claim in the paper carries its epistemic status.
 
@@ -113,8 +113,8 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
   author={Vanhorn, Joseph},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.22968135},
-  howpublished={Preprint. Zenodo. \url{https://doi.org/10.5281/zenodo.22968135}}
+  doi={10.5281/zenodo.23308151},
+  howpublished={Preprint. Zenodo. \url{https://doi.org/10.5281/zenodo.23308151}}
 }
 ```
 
@@ -122,7 +122,7 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ```
 Vanhorn, J. (2026). Qualia Algebra: A Mathematical Framework for Consciousness,
 from First Principles to Working Semantics [Preprint]. Zenodo.
-https://doi.org/10.5281/zenodo.22968135
+https://doi.org/10.5281/zenodo.23308151
 ```
 
 (The badge at the top carries the concept DOI, 10.5281/zenodo.17685405, which always resolves to the latest version; the citation above is this paper's own DOI. Software archives of this repository from 2025 remain on Zenodo under the same concept DOI.)
@@ -135,7 +135,7 @@ https://doi.org/10.5281/zenodo.22968135
 No, and the paper does not say it is. Its deepest claim — that experience comes first — is an axiom: the starting point, not something it proves. The measurements so far are the framework's own studies of its own instrument and of small language models, and they need independent checking. The tests that could overturn the framework are written down in advance, with their thresholds (§10.4).
 
 **Does it derive physics from consciousness?**
-No. It offers a reading of quantum measurement as synchronization between observers rather than collapse, and it names the theorems that reading still owes answers to, Bell's among them. Its one physics prediction cannot be tested until capacity is defined for a physical apparatus. The reciprocity it shares with Dewey Larson's Reciprocal System is inherited, not independent: QA took its reciprocal identity, its quaternion notation and its treatment of change as rotation from Bruce Peret's RS2.
+No. It offers a reading of quantum measurement as synchronization between observers rather than collapse, and it names the theorems that reading still owes answers to, Bell's among them. For Bell it proposes one law, Law P, which caps Bell correlations at the quantum maximum; the law is posited, not derived. Its one physics prediction cannot be tested until capacity is defined for a physical apparatus. The reciprocity it shares with Dewey Larson's Reciprocal System is inherited, not independent: QA took its reciprocal identity, its quaternion notation and its treatment of change as rotation from Bruce Peret's RS2.
 
 **What is "the mirror"?**
 In logarithmic coordinates, the cosmic sector — everything outside your personal focus, out there and in here — is your point-reflection through consensus: ξ ↦ −ξ. Your unseen is your reflection, and consensus is the mirror.
