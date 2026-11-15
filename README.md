@@ -87,7 +87,7 @@ python code/core/observer_capacity.py
 ### Related work
 
 - **[The semantic core](https://github.com/QAv2/agi-semantic-core)** — the dictionary, the algebra's implementation, and the experiments reported in the paper's §7.3, §8 and §11.5.
-- **[The Oracle](https://qav2-oracle.netlify.app)** — the framework's laws run end to end on a person's own words, with no generative language model deciding any reading (§8.8).
+- **[The Oracle](https://qav2.github.io/oracle/)** — the framework's laws run end to end on a person's own words, with no generative language model deciding any reading (§8.8).
 - **[Consciousness-Structured Semantic Encoding](https://github.com/QAv2/consciousness-structured-encoding)** — the companion paper on the dictionary's interference structure at the 1,316-concept snapshot.
 
 ---
