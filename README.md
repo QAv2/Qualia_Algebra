@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17685405.svg)](https://doi.org/10.5281/zenodo.17685405)
 
-**The paper (September 2026, revised October 2026):** *Qualia Algebra: A Mathematical Framework for Consciousness, from First Principles to Working Semantics* — preprint on Zenodo, [doi.org/10.5281/zenodo.23308151](https://doi.org/10.5281/zenodo.23308151) ([record page](https://zenodo.org/records/23308151)). The deposit holds the paper as PDF and Markdown, and a supplementary archive with the dictionary snapshot and the study scripts. Where the documents in this repository differ from the paper, the paper governs (see its Appendix C).
+**The paper (September 2026, revised November 2026):** *Qualia Algebra: A Mathematical Framework for Consciousness, from First Principles to Working Semantics* — preprint on Zenodo, [doi.org/10.5281/zenodo.25585109](https://doi.org/10.5281/zenodo.25585109) ([record page](https://zenodo.org/records/25585109)). The deposit holds the paper as PDF and Markdown, and a supplementary archive with the dictionary snapshot and the study scripts. Where the documents in this repository differ from the paper, the paper governs (see its Appendix C).
 
 Qualia Algebra (QA) starts from the one fact that survives total skepticism, *I exist*. From there it develops a grammar of how experience manifests, a geometry of meaning, a bound on how much an observer can hold, and an account of how a shared world forms among many observers. It then builds that geometry into a working semantic dictionary and tests it. Every claim in the paper carries its epistemic status.
 
@@ -39,16 +39,15 @@ Every claim in the paper is labeled: a derivation inside the mathematics, a meas
 - **Capacity.** C_max = √(K·B). The square root follows from the pairwise cost of keeping distinctions apart. The dependence on connectivity and bandwidth is posited, and the scale is calibrated to observation.
 - **Three dimensions.** Three-dimensional perception is posited, with the capacity band calibrated to it. Knot theory and the quaternions' native handling of three-dimensional rotation are supporting considerations, not a derivation.
 - **The log-space chart.** Reciprocity between an observer's focus and their unseen becomes vector algebra: the two sum to zero, consensus is the origin and the mirror, and the pure witness lies at infinite log-distance from every manifest state. *(Derivation.)*
-- **The semantic algebra.** The dictionary of 3,108 concepts carries a defined algebra — Hamilton composition on quaternion cores, a versine law for the scalar that composition records, a complement contract — and a type system drawn from the I Ching. Its formal specification is Appendix A of the paper.
+- **The semantic algebra.** The dictionary of 3,130 concepts carries a defined algebra — Hamilton composition on quaternion cores, a versine law for the scalar that composition records, a complement contract separating complements near 90° from directional reversals near 180° — and a type system drawn from the I Ching. Its formal specification is Appendix A of the paper.
 - **Statistics does not hold the geometry.** A widely used sentence embedder recovers between two-fifths and half of the dictionary's coordinates in-sample, and less out of sample; a model seventy times larger recovers no more. Angular supervision teaches a small embedder the dictionary's pairwise angles at a small cost to its sentence-level performance. *(Measured.)*
 - **The instrumented walk.** The contemplative practice *neti neti* ("not this, not this"), run as a scripted conversation on a small language model, produced the words of the return while the model's internal state wandered, path-dependently, and came no closer to the state the words describe. *(Measured; pre-registered.)*
 - **Self-report.** Untrained, a small model's reports about its own internal states carry no detectable information. A trained readout can track those states and stay silent on sham trials. This is a necessary step toward any report counting as evidence; it is not a claim that any machine is conscious. *(Measured; pre-registered.)*
 
-**Predictions.** The paper states twenty predictions (§10.3). Nineteen have falsification conditions; one, about quantum measurement, awaits a physical definition of capacity. Three tests would force major revision of the framework's account of capacity if they failed (§10.4):
+**Predictions.** The paper states twenty predictions (§10.3), each with its falsification condition. Two tests would force major revision of the framework's account of capacity if they failed (§10.4):
 
 1. **N1** — a validated measure of neural integration does not track capacity in the square-root form.
 2. **N2** — working-memory capacity does not scale as √(K·B) across individuals and interventions.
-3. **N6** — perceived dimensionality never varies with measured K·B under any intervention.
 
 The internal studies — of the dictionary and of small language models — await independent replication.
 
@@ -113,8 +112,8 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
   author={Vanhorn, Joseph},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23308151},
-  howpublished={Preprint. Zenodo. \url{https://doi.org/10.5281/zenodo.23308151}}
+  doi={10.5281/zenodo.25585109},
+  howpublished={Preprint. Zenodo. \url{https://doi.org/10.5281/zenodo.25585109}}
 }
 ```
 
@@ -122,7 +121,7 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ```
 Vanhorn, J. (2026). Qualia Algebra: A Mathematical Framework for Consciousness,
 from First Principles to Working Semantics [Preprint]. Zenodo.
-https://doi.org/10.5281/zenodo.23308151
+https://doi.org/10.5281/zenodo.25585109
 ```
 
 (The badge at the top carries the concept DOI, 10.5281/zenodo.17685405, which always resolves to the latest version; the citation above is this paper's own DOI. Software archives of this repository from 2025 remain on Zenodo under the same concept DOI.)
@@ -135,7 +134,7 @@ https://doi.org/10.5281/zenodo.23308151
 No, and the paper does not say it is. Its deepest claim — that experience comes first — is an axiom: the starting point, not something it proves. The measurements so far are the framework's own studies of its own instrument and of small language models, and they need independent checking. The tests that could overturn the framework are written down in advance, with their thresholds (§10.4).
 
 **Does it derive physics from consciousness?**
-No. It offers a reading of quantum measurement as synchronization between observers rather than collapse, and it names the theorems that reading still owes answers to, Bell's among them. For Bell it proposes one law, Law P, which caps Bell correlations at the quantum maximum; the law is posited, not derived. Its one physics prediction cannot be tested until capacity is defined for a physical apparatus. The reciprocity it shares with Dewey Larson's Reciprocal System is inherited, not independent: QA took its reciprocal identity, its quaternion notation and its treatment of change as rotation from Bruce Peret's RS2.
+No. Matter and energy are real whether witnessed or not, and the witness generates neither. Read from inside the box, Schrödinger's cat witnesses its own single outcome, and an outside observer who opens the box phase-locks into the reality the cat already holds; nothing collapses and no worlds branch. The reading meets physics at one kind of place, coherence across a witness (Prediction P1: a witnessed event cannot be unwitnessed, `V = 0`), which single-lab reversal and extended Wigner's-friend experiments could test. The reciprocity it shares with Dewey Larson's Reciprocal System is historical lineage, not a physics premise of this paper.
 
 **What is "the mirror"?**
 In logarithmic coordinates, the cosmic sector — everything outside your personal focus, out there and in here — is your point-reflection through consensus: ξ ↦ −ξ. Your unseen is your reflection, and consensus is the mirror.
